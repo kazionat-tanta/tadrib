@@ -150,7 +150,7 @@
 <script>
 var PROGRAMS = [
   { id:"enr-intro", title:"برنامج تعريفي بالهيئة القومية لسكك حديد مصر", sub:"حجم الأعمال والمسؤوليات وطموح التطوير",
-    video:"enr-intro.mp4", poster:"poster.jpg", duration:"6:30", youtube:"" },
+    video:"enr-intro.mp4", poster:"poster.jpg", duration:"6:30", youtube:"https://youtu.be/HhfGEOOpUrY" },
   { id:"time", title:"إدارة الوقت", sub:"ترتيب الأولويات والتعامل مع المقاطعات", video:"", youtube:"" },
   { id:"writing", title:"الكتابة الإدارية", sub:"المكاتبات والتقارير والمخاطبات الرسمية", video:"", youtube:"" },
   { id:"archive", title:"الأرشيف", sub:"تنظيم المستندات والملفات وحفظها", video:"", youtube:"" },
@@ -193,8 +193,7 @@ function openLesson(p){
   playWrap.classList.remove("playing");
   if (p.youtube){
     ytBox.className = "yt";
-    ytText.innerHTML = '<b>للمشاهدة بجودة أعلى على يوتيوب</b>' +
-      '<a href="' + p.youtube + '" target="_blank" rel="noopener">للمشاهدة بجودة أعلى على يوتيوب</a>';
+    ytText.innerHTML = '<a href="' + p.youtube + '" target="_blank" rel="noopener">للمشاهدة بجودة أعلى على يوتيوب</a>';
   } else {
     ytBox.className = "yt soon";
     ytText.innerHTML = '<b>للمشاهدة بجودة أعلى على يوتيوب</b>' +
